@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Library Management Logo">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="40" fill="#eef2ff"/>
+  <g transform="translate(40 35)">
+    <path d="M12 20h96a4 4 0 0 1 4 4v80a4 4 0 0 1 -4 4H12a4 4 0 0 1 -4 -4V24a4 4 0 0 1 4 -4Z" fill="url(#grad)" opacity="0.95"/>
+    <path d="M16 28h88v14H16zm0 22h88v10H16zm0 18h88v10H16zm0 18h88v10H16z" fill="#ffffff" opacity="0.9"/>
+    <path d="M20 110h96a4 4 0 0 1 4 4v30a4 4 0 0 1 -4 4H20a4 4 0 0 1 -4 -4v-30a4 4 0 0 1 4 -4Z" fill="#f8fafc" stroke="#c7d2fe" stroke-width="4"/>
+    <path d="M35 130h20a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H35a4 4 0 0 1 -4 -4v-14a4 4 0 0 1 4 -4Z" fill="#4f46e5"/>
+    <path d="M65 130h20a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H65a4 4 0 0 1 -4 -4v-14a4 4 0 0 1 4 -4Z" fill="#2563eb"/>
+    <path d="M23 35l28 -16 28 16v58l-28 16-28 -16z" fill="#ffffff" opacity="0.95"/>
+    <path d="M23 35l28 -16 28 16" fill="none" stroke="#1d4ed8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M51 19v68" fill="none" stroke="#1d4ed8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M30 35v58" fill="none" stroke="#1d4ed8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M72 35v58" fill="none" stroke="#1d4ed8" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="120" y="210" text-anchor="middle" fill="#1f2937" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">LibPulse</text>
+</svg>

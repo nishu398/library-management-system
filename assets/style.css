@@ -1,0 +1,198 @@
+body {
+    background: linear-gradient(180deg, #dbeafe 0%, #bfdbfe 45%, #93c5fd 100%);
+}
+
+.stApp {
+    font-family: 'Segoe UI', sans-serif;
+    color: #0f172a;
+}
+
+[data-testid="stAppViewContainer"],
+[data-testid="stMainContent"],
+section.main,
+.css-18e3th9,
+.css-1d391kg,
+.css-1hynsf2,
+.block-container,
+.stApp > div {
+    background: rgba(255, 255, 255, 0.92) !important;
+}
+
+.css-1d391kg {
+    background: rgba(255, 255, 255, 0.95) !important;
+}
+
+.login-hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 32px;
+    border-radius: 28px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.95), rgba(16, 185, 129, 0.88));
+    box-shadow: 0 30px 60px rgba(15, 23, 42, 0.14);
+    color: white;
+    margin-bottom: 28px;
+}
+
+.login-hero-text {
+    max-width: 560px;
+}
+
+.login-hero-badge {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.2);
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.login-hero h1 {
+    margin: 0;
+    font-size: 3rem;
+    line-height: 1.05;
+}
+
+.login-hero p {
+    margin-top: 18px;
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.login-hero-graphic {
+    position: relative;
+    min-width: 220px;
+    min-height: 220px;
+}
+
+.book-stack,
+.book-stack--alt {
+    position: absolute;
+    width: 110px;
+    height: 130px;
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(10px);
+    animation: float 5s ease-in-out infinite;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.2);
+}
+
+.book-stack {
+    top: 14px;
+    left: 0;
+}
+
+.book-stack--alt {
+    top: 66px;
+    left: 74px;
+    transform: rotate(-9deg);
+    background: rgba(255, 255, 255, 0.26);
+    animation-delay: 0.9s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+}
+
+.login-box {
+    background: white;
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 24px 50px rgba(15, 23, 42, 0.08);
+    border: 1px solid rgba(15, 23, 42, 0.05);
+}
+
+.login-box h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    color: #0f172a;
+    font-size: 2rem;
+}
+
+.login-box .stButton>button {
+    background: linear-gradient(90deg, #4f46e5, #2563eb) !important;
+    border: none !important;
+    color: white !important;
+    padding: 12px 22px !important;
+    border-radius: 14px !important;
+    font-size: 1rem !important;
+}
+
+.login-box .stTextInput>div>div>input,
+.login-box .stTextInput>div>div>textarea {
+    border-radius: 14px !important;
+    padding: 14px !important;
+}
+
+.login-box .stTextInput label,
+.login-box .stTextInput label span {
+    color: #475569 !important;
+}
+
+.dashboard-hero {
+    padding: 28px 26px;
+    border-radius: 26px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.12), rgba(16, 185, 129, 0.08));
+    border: 1px solid rgba(59, 130, 246, 0.16);
+    margin-bottom: 20px;
+}
+
+.dashboard-hero h2 {
+    margin-bottom: 8px;
+}
+
+.dashboard-hero p {
+    margin: 0;
+    color: #334155;
+    font-size: 1rem;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #111827;
+}
+
+.stButton>button {
+    background-color: #4f46e5;
+    color: white;
+}
+
+.stButton>button:hover {
+    background-color: #4338ca;
+}
+
+.stTextInput>div>div>input {
+    border-radius: 8px;
+}
+
+.stSelectbox>div>div>div {
+    border-radius: 8px;
+}
+
+..reportview-container .markdown-text-container {
+    font-size: 16px;
+}
+
+.category-banner {
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    background: rgba(59, 130, 246, 0.12);
+    color: #0f172a;
+    border: 1px solid rgba(59, 130, 246, 0.25);
+    font-weight: 600;
+    animation: categoryGlow 0.9s ease;
+}
+
+@keyframes categoryGlow {
+    0% { transform: scale(0.96) translateY(-10px); opacity: 0; }
+    50% { transform: scale(1.02) translateY(2px); opacity: 1; }
+    100% { transform: scale(1) translateY(0px); opacity: 1; }
+}
+
+.css-1hynsf2 {
+    background: #ffffffcc;
+}
